@@ -25,7 +25,7 @@
 | --- | --- | --- |
 | `dev-workflow` | `skills/dev-workflow/SKILL.md` | 命名与文档架构、代码三层物理隔离、任务分流与大改四阶段门禁、按需选图闭环与双源联动同步 |
 | `engineering-quality-standard` | `skills/engineering-quality-standard/SKILL.md` | 编码前查清事实、外科手术式改动、拒绝折中代码、分层真实验证、Fail loud 对账与结构化 Commit 规范 |
-| `doc-writing-standard` | `skills/doc-writing-standard/SKILL.md` | 面向人类阅读的中文写作标准（层层总分、连贯自然段、克制散乱无序列表、表前必有引导句） |
+| `doc-writing-standard` | `skills/doc-writing-standard/SKILL.md` | 面向人类阅读的中文写作标准（层层总分、连贯自然段、克制散乱无序列表、表前必有引导句、终态快照陈述） |
 | `ppt-delivery-standard` | `skills/ppt-delivery-standard/SKILL.md` | PPT Master 转换与桌面 PowerPoint 验收底线（自然段自动重排、原生图表编辑数据联动、真实样稿先行） |
 
 ## 三、业务项目首次接入步骤（人机通用）
