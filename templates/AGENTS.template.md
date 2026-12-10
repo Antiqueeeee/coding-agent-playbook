@@ -12,7 +12,7 @@
 
 第三，**复用与分层底线**：坚持根因优先与底座复用，不重复造轮子；保持公共底座层、业务模块层与入口层的物理目录隔离，底座不反向依赖业务层，也不把业务专属错误码或枚举反向写死在底座中。
 
-第四，**真实验证与显性失败**：单测通过不等于完成，改动交付必须包含代码之外的真实运行验证证据，并与功能文档验收项逐条对账，显式列出“跳过了什么、有什么 warning、没验证到什么”；未获明确授权不擅自执行 `git commit`。
+第四，**真实验证、显性失败与有序本地提交**：单测通过不等于完成，改动交付必须包含代码之外的真实运行验证证据，并与功能文档验收项逐条对账，显式列出“跳过了什么、有什么 warning、没验证到什么”；实施与文档迭代过程中须按已验证的逻辑单元有序执行本地 `git commit`（按文件路径精准暂存，严禁盲目 `git add -A`，除非用户明确要求暂不提交），但未获明确授权严禁执行 `git push` 或改写已有 Git 历史。
 
 ## 二、团队规范与项目资产路由
 
@@ -21,7 +21,7 @@
 | 场景 | 对应位置 / 团队公共技能 |
 | --- | --- |
 | 研发闭环、任务分流、大改门禁、按需选图与双源同步 | `.agents/skills/dev-workflow/SKILL.md` |
-| 编码纪律、真实验证、Fail loud 与结构化提交规范 | `.agents/skills/engineering-quality-standard/SKILL.md` |
+| 编码纪律、真实验证、Fail loud 与有序本地提交规范 | `.agents/skills/engineering-quality-standard/SKILL.md` |
 | 撰写或润色面向人类阅读的各类文档与规范 | `.agents/skills/doc-writing-standard/SKILL.md` |
 | 生成、转换或验收 PPT（含 PPT Master） | `.agents/skills/ppt-delivery-standard/SKILL.md` |
 | 升级团队公共规范版本或查看接入/贡献说明 | `.agents/README.md` |
