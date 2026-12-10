@@ -23,7 +23,7 @@
 
 | 技能名称 | 路径 | 核心解决的问题 |
 | --- | --- | --- |
-| `dev-workflow` | `skills/dev-workflow/SKILL.md` | 命名与文档架构、代码三层物理隔离、任务分流与大改四阶段门禁、按需选图闭环与双源联动同步 |
+| `dev-workflow` | `skills/dev-workflow/SKILL.md` | 命名与文档架构、业务详设深度底线、代码三层物理隔离、任务分流与多域垂直闭环、按需选图与双源同步 |
 | `engineering-quality-standard` | `skills/engineering-quality-standard/SKILL.md` | 编码前查清事实、外科手术式改动、拒绝折中代码、分层真实验证、Fail loud 对账与有序本地 Commit 规范 |
 | `doc-writing-standard` | `skills/doc-writing-standard/SKILL.md` | 面向人类阅读的中文写作标准（层层总分、连贯自然段、克制散乱无序列表、表前必有引导句、终态快照陈述） |
 | `ppt-delivery-standard` | `skills/ppt-delivery-standard/SKILL.md` | PPT Master 转换与桌面 PowerPoint 验收底线（自然段自动重排、原生图表编辑数据联动、真实样稿先行） |
